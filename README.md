@@ -20,9 +20,6 @@
   <a href="https://status.aiccrop.com/">
     <img src="https://img.shields.io/badge/Status-Health%20Check-10B981?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Status" />
   </a>
-  <a href="https://aiccrop.com/feed/">
-    <img src="https://img.shields.io/badge/RSS-Feed-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS" />
-  </a>
   <a href="mailto:contact.github@aiccrop.com">
     <img src="https://img.shields.io/badge/Email-Contact-6366F1?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
   </a>
